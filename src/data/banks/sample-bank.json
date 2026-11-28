@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "id": "sample-demo-01",
+    "title": "Contoh Bank Demo (Matematika)",
+    "mapelId": "mtk",
+    "kelas": "5",
+    "description": "Bank contoh untuk uji engine. Ganti dengan hasil generate AI berdasarkan kisi-kisi.",
+    "questionCount": 5,
+    "sourceKisi": "Kisi-kisi ASAS Mtk Kls 5 TP. 26-27.xlsx",
+    "createdAt": "2026-11-28"
+  },
+  "questions": [
+    {
+      "id": "q01",
+      "type": "multiple_choice",
+      "stem": "Hasil dari 25 × 4 adalah …",
+      "choices": [
+        { "id": "a", "text": "90" },
+        { "id": "b", "text": "100" },
+        { "id": "c", "text": "110" },
+        { "id": "d", "text": "120" }
+      ],
+      "answer": "b",
+      "explanation": "25 × 4 = 100.",
+      "indicator": "Operasi hitung bilangan cacah",
+      "points": 1,
+      "tags": ["perkalian"]
+    },
+    {
+      "id": "q02",
+      "type": "true_false",
+      "stem": "Setiap bilangan genap habis dibagi 2.",
+      "answer": true,
+      "explanation": "Definisi bilangan genap adalah bilangan yang habis dibagi 2.",
+      "indicator": "Sifat bilangan",
+      "points": 1,
+      "tags": ["bilangan"]
+    },
+    {
+      "id": "q03",
+      "type": "short",
+      "stem": "Berapakah 1/2 + 1/4? (tulis dalam bentuk pecahan paling sederhana)",
+      "answer": "3/4",
+      "explanation": "1/2 = 2/4, lalu 2/4 + 1/4 = 3/4.",
+      "indicator": "Penjumlahan pecahan",
+      "points": 2,
+      "tags": ["pecahan"]
+    },
+    {
+      "id": "q04",
+      "type": "multiple_select",
+      "stem": "Pilih semua bilangan prima di bawah ini!",
+      "choices": [
+        { "id": "a", "text": "2" },
+        { "id": "b", "text": "4" },
+        { "id": "c", "text": "5" },
+        { "id": "d", "text": "9" }
+      ],
+      "answer": ["a", "c"],
+      "explanation": "2 dan 5 adalah bilangan prima. 4 dan 9 bukan.",
+      "indicator": "Bilangan prima",
+      "points": 2,
+      "tags": ["prima"]
+    },
+    {
+      "id": "q05",
+      "type": "matching",
+      "stem": "Cocokkan operasi di kiri dengan hasil yang benar di kanan.",
+      "pairs": [
+        { "left": "12 + 8", "right": "20" },
+        { "left": "15 − 7", "right": "8" },
+        { "left": "6 × 3", "right": "18" }
+      ],
+      "answer": {
+        "12 + 8": "20",
+        "15 − 7": "8",
+        "6 × 3": "18"
+      },
+      "explanation": "Hitung masing-masing operasi dasar.",
+      "indicator": "Operasi hitung dasar",
+      "points": 3,
+      "tags": ["operasi"]
+    }
+  ]
+}
